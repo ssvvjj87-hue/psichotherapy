@@ -84,6 +84,9 @@ section{padding:88px 0}
 .rbody dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:4px 0 0}
 .rbody dt{font-weight:600;color:var(--muted)}
 .rbody dd{margin:0}
+.rbody .btn{align-self:flex-start;margin-top:10px}
+.center-lead{text-align:center;margin-left:auto;margin-right:auto}
+@media(max-width:700px){.rbody .btn{align-self:stretch;text-align:center}}
 @media(max-width:700px){.rrow{grid-template-columns:minmax(0,1fr)}.rph{height:190px}.rbody{padding:18px 20px}}
 
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 6px 24px rgba(62,47,102,.08)}
@@ -231,24 +234,7 @@ footer a{overflow-wrap:anywhere}
 
 <section id="routes"><div class="wrap">
 <h2 class="center">Куда поедем</h2>
-<div class="first"><h3>Водопад Ба Хо</h3>
-<p>Короткая дорога, лёгкий путь к воде, можно купаться.</p>
-<ul class="tick" style="color:#EDE7F3;margin:0 0 14px">
-<li>Дорога: ~25 км на север, 30–45 минут на байке.</li>
-<li>Пешком: около 15–20 минут до первого озера.</li>
-<li>Вход в комплекс: 185 000 ₫, каждый оплачивает сам, отдельно от цены похода.</li>
-<li>Купание в озёрах, есть кафе и тень.</li>
-<li>Возраст: с 14 лет, маленьких детей не берём.</li>
-</ul>
-<p><b>Стоимость: 300 000 ₫ (около $11).</b> Дату сообщим в боте.</p>
-<div class="cta-row cta-solo"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div></div>
-<div class="bars" aria-label="Расстояние от Нячанга" style="margin-top:40px">
-<div class="bar">Ба Хо<span style="width:42%">~25 км, север</span></div>
-<div class="bar">Суой Тиен<span style="width:42%">~25 км, юго-запад</span></div>
-<div class="bar">Суой Лать<span style="width:50%">~30 км, запад</span></div>
-<div class="bar">Янг Бэй<span style="width:80%">40–50 км, юго-запад</span></div>
-<div class="bar">Суой Мау<span style="width:100%">~60 км, запад</span></div>
-</div>
+<p class="lead center-lead">Возраст: с 14 лет, маленьких детей не берём. Дату ближайшего выезда сообщим в боте.</p>
 <div class="cards" id="cards"></div>
 <p class="note" style="margin-top:18px">Цены взяты из путеводителей и сайтов комплексов 20 декабря 2026. Накануне выезда уточняем на месте.</p>
 </div></section>
@@ -291,7 +277,7 @@ footer a{overflow-wrap:anywhere}
 <script>
 {
 const routes=[
-{n:"Водопад Ба Хо",img:"img/baho.jpg",tag:"Лучший старт",top:1,lvl:1,road:"~25 км на север, 30–45 минут",walk:"15–20 минут до первого озера",fee:"185 000 ₫",swim:"Да, в озёрах, есть кафе"},
+{n:"Водопад Ба Хо",img:"img/baho.jpg",tag:"Лучший старт",top:1,lvl:1,road:"~25 км на север, 30–45 минут",walk:"15–20 минут до первого озера",fee:"185 000 ₫, оплачивается отдельно",swim:"Да, в озёрах, есть кафе",price:"300 000 ₫ (около $11)"},
 {n:"Ручей Суой Тиен",img:"img/thacq3.jpg",tag:"Близко и просто",lvl:1,road:"~25 км на юго-запад",walk:"Прогулка вверх по ручью",fee:"110 000 ₫",swim:"Да, прохладная чистая вода"},
 {n:"Ручей Суой Лать",img:"img/serene.jpg",tag:"Отдых у воды",lvl:1,road:"~30 км на запад",walk:"Почти без ходьбы",fee:"~150 000 ₫, с обедом",swim:"Да, вода по грудь"},
 {n:"Водопад Суой Мау",img:"img/thacq1.jpg",tag:"Далеко, но красиво",lvl:2,road:"~60 км на запад, дорога извилистая",walk:"Не указано",fee:"Уточняем",swim:"Да, четыре каскада"},
@@ -308,7 +294,9 @@ document.getElementById('cards').innerHTML=routes.map(r=>`<article class="rrow">
 <dt>Пешком</dt><dd>${r.walk}</dd>
 <dt>Вход</dt><dd>${r.fee}</dd>
 <dt>Купание</dt><dd>${r.swim}</dd>
+<dt>Поход</dt><dd>${r.price||"Цену сообщим в боте"}</dd>
 </dl>
+<a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a>
 </div>
 </article>`).join('');
 
