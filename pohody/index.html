@@ -6,16 +6,17 @@
 <title>Трансформационные походы</title>
 <meta name="claude:search" content="Лендинг трансформационных походов: однодневные выезды из Нячанга к водопадам и рекам с медитацией и практиками осознанности. Большое фото водопада на первом экране с текстом на тёмной подложке, главы дня на фото, карточки маршрутов с фото, программа, ведущий, что взять и безопасность. Похоже на сайт ретрита или туристического похода.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#F8EFE6;--surface:#FFF9F3;--peach:#E9C9AE;--sand:#F1E2D2;--line:#E4D3C2;--plum:#3E2F66;--lav:#A996CC;--lav-ink:#6B5A9A;--gold:#C49A52;--gold-ink:#8A6A2E;--green:#4A6B43;--navy:#2E3A55;--ink:#3A3342;--muted:#6E6577;--on-dark:#FFF9F3}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
 html{scroll-padding-top:64px;scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.08;margin:0;color:var(--plum);font-weight:500}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.1;margin:0;color:var(--plum);font-weight:700;letter-spacing:-.01em}
+h1,h2{font-weight:800;letter-spacing:-.02em}
 h1{font-size:clamp(36px,6vw,58px)}
-h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
+h2{font-size:clamp(30px,4.8vw,50px);margin-bottom:18px}
 h3{font-size:22px;font-weight:600}
 a{color:var(--lav-ink)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 18px}
@@ -31,9 +32,8 @@ nav{position:sticky;top:0;z-index:5;background:rgba(248,239,230,.94);backdrop-fi
 nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
 nav a{flex:none;text-decoration:none;padding:8px 14px;border-radius:999px;font-weight:600;font-size:15px;color:var(--plum)}
 nav a:hover,nav a:focus-visible{background:var(--peach);outline:none}
-.btn{display:inline-block;background:var(--plum);color:#FFF9F3;text-decoration:none;font-weight:600;font-size:18px;letter-spacing:.02em;padding:18px 40px;border-radius:8px;box-shadow:0 10px 28px rgba(46,58,85,.22);transition:transform .15s,box-shadow .15s}
-.btn:hover,.btn:focus-visible{transform:translateY(-1px);box-shadow:0 14px 32px rgba(46,58,85,.3);outline:none}
-.hero-photo .btn,.first .btn,.final .btn{background:#FFF9F3;color:var(--plum)}
+.btn{display:inline-block;background:#D9692E;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:18px;letter-spacing:.02em;padding:18px 40px;border-radius:8px;box-shadow:0 10px 28px rgba(217,105,46,.28);transition:transform .15s,box-shadow .15s}
+.btn:hover,.btn:focus-visible{background:#C2571F;transform:translateY(-1px);box-shadow:0 14px 32px rgba(46,58,85,.3);outline:none}
 .btn.small{font-size:14px;padding:9px 18px;border-radius:6px;box-shadow:none}
 nav .wrap{align-items:center;flex-wrap:nowrap;overflow:hidden;scrollbar-width:none}
 nav .wrap::-webkit-scrollbar{display:none}
@@ -46,7 +46,8 @@ nav .wrap .btn.small{margin-left:auto;flex:none}
 .final{background:var(--plum);color:var(--on-dark);text-align:left}
 .final h2{color:var(--on-dark)}
 .final p{color:#EDE7F3;max-width:36em}
-section{padding:52px 0}
+section{padding:88px 0}
+@media(max-width:700px){section{padding:64px 0}}
 .lead{font-size:18px;color:var(--muted);max-width:44em;margin:0 0 24px}
 .note{font-size:14px;color:var(--muted)}
 .rule{display:flex;align-items:center;gap:14px;color:var(--gold);margin:0 auto;max-width:1180px;padding:0 18px}
@@ -56,8 +57,10 @@ section{padding:52px 0}
 .key b{color:var(--plum)}
 .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
 .why div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 6px 24px rgba(62,47,102,.08)}
-.why h3{font-size:20px;margin-bottom:6px}
+.why h3{font-size:20px;line-height:1.25;margin:0 0 14px;text-align:center;min-height:2.5em;display:flex;align-items:center;justify-content:center}
+@media(max-width:600px){.why h3{min-height:0}}
 .why p{margin:0;font-size:15.5px}
+.why p.fine{margin-top:8px;font-size:13px;color:var(--muted)}
 .num{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:999px;background:var(--plum);color:var(--on-dark);font-family:"Playfair Display",serif;font-weight:600;font-size:18px;margin-bottom:10px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 6px 24px rgba(62,47,102,.08)}
@@ -92,13 +95,13 @@ ul.tick li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;hei
 .sos div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 18px}
 .sos b{font-family:"Playfair Display",serif;font-size:28px;color:var(--plum);display:block;line-height:1}
 
-.hero-photo{position:relative;min-height:min(92vh,800px);display:flex;align-items:center;background:#2E3A55 url(img/baho.jpg) center 55%/cover no-repeat;color:var(--on-dark)}
+.hero-photo{position:relative;min-height:min(92vh,800px);display:flex;align-items:center;background:#2E3A55 url(img/baho.jpg?v=2) center 60%/cover no-repeat;color:var(--on-dark)}
 .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(46,58,85,.88) 0%,rgba(46,58,85,.78) 40%,rgba(46,58,85,.35) 58%,rgba(46,58,85,.08) 75%,rgba(46,58,85,0) 100%)}
 @media(max-width:760px){.hero-photo::after{background:linear-gradient(180deg,rgba(46,58,85,.35) 0%,rgba(46,58,85,.6) 45%,rgba(46,58,85,.9) 100%)}}
 .hero-in{position:relative;z-index:1;width:100%;max-width:1320px;margin:0 auto;padding:40px 24px}
 .hero-in .eyebrow{display:inline-block;color:#E2C58E;font-size:15px;font-weight:600;letter-spacing:.04em;margin-bottom:14px;text-shadow:0 1px 8px rgba(0,0,0,.4)}
 .hero-in .box{max-width:760px}
-.hero-in h1{color:var(--on-dark);font-size:clamp(40px,7vw,78px);line-height:1.02;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero-in h1{color:var(--on-dark);font-size:clamp(22px,7vw,74px);overflow-wrap:normal;hyphens:manual;line-height:1.02;text-shadow:0 2px 18px rgba(0,0,0,.45)}
 .hero-in .lede{color:#FFF3E6;text-shadow:0 1px 10px rgba(0,0,0,.45);font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:clamp(19px,2.4vw,24px);max-width:30em;margin:20px 0 0}
 .hero-in .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .hero-in .chips span{background:rgba(255,249,243,.92);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;color:var(--plum)}
@@ -109,6 +112,9 @@ ul.tick li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;hei
 .om img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:24px;box-shadow:0 6px 24px rgba(62,47,102,.12);-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent);mask-image:linear-gradient(180deg,#000 75%,transparent)}
 @media(max-width:700px){.om{grid-template-columns:minmax(0,1fr)}.om img{max-width:320px}}
 .om .lead{color:var(--ink)}
+.om-tag{color:#D9692E;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin:0 0 8px}
+.om h2{margin-bottom:6px}
+.om-role{font-size:18px;color:var(--ink);opacity:.75;margin:0 0 18px}
 .card .ph{margin:-22px -22px 4px;height:190px;border-radius:14px 14px 0 0;background:var(--sand) center/cover no-repeat;position:relative;display:flex;align-items:flex-end;padding:14px 18px}
 .card .ph.none{background:linear-gradient(135deg,var(--peach),var(--sand))}
 .card .ph.none span{font-family:"Playfair Display",serif;font-style:italic;color:var(--plum);font-size:15px}
@@ -131,10 +137,10 @@ ul.tick li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;hei
 @media(min-width:901px){.journey .chap{background-attachment:fixed}}
 .journey .chap::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(46,58,85,.05) 30%,rgba(62,47,102,.82) 100%),linear-gradient(90deg,rgba(46,58,85,.45) 0%,rgba(46,58,85,0) 60%)}
 .journey .chap.r::before{background:linear-gradient(180deg,rgba(46,58,85,.05) 30%,rgba(46,58,85,.85) 100%),linear-gradient(90deg,rgba(46,58,85,.45) 0%,rgba(46,58,85,0) 60%)}
-.journey .in{position:relative;z-index:1;width:100%;max-width:1180px;margin:0 auto;padding:0 18px 64px;display:grid;grid-template-columns:auto minmax(0,420px);justify-content:start;gap:22px;align-items:end}
-@media(max-width:600px){.journey .in{grid-template-columns:minmax(0,80%);gap:6px}}
+.journey .in{position:relative;z-index:1;width:100%;max-width:1180px;margin:0 auto;padding:0 18px 64px}
+.journey .in>div{max-width:620px;margin:0 auto;text-align:center}
 .journey .in p{margin:0}
-.journey .n{font-family:"Playfair Display",serif;font-size:clamp(64px,10vw,120px);line-height:.85;color:#E2C58E;font-weight:500}
+.journey .n{color:#E2C58E;margin-right:.35em;font-weight:800}
 .journey h2{color:var(--on-dark);font-size:clamp(30px,4.6vw,48px);margin:0 0 10px}
 .journey p{margin:0;font-size:18px;color:#F3ECF4;max-width:34em}
 .journey .t{display:inline-block;margin-bottom:12px;background:rgba(255,249,243,.92);color:var(--plum);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:600}
@@ -150,6 +156,8 @@ footer .cr p{margin:4px 0 0}
 footer{padding:10px 0 14px;font-size:14px;color:var(--muted)}
 footer ul{padding-left:1.2em}
 footer a{overflow-wrap:anywhere}
+@media(max-width:700px){section>.wrap>h2,.final h2{text-align:center}.journey h2,.journey p{text-align:center}.cta-row,.first .btn{text-align:center;display:block}.first .btn,.cta-row .btn{display:inline-block}.first{text-align:center}.first ul{text-align:left}}
+@media(max-width:480px){.hero-in{padding-left:16px;padding-right:16px}}
 </style>
 </head>
 <body>
@@ -175,35 +183,34 @@ footer a{overflow-wrap:anywhere}
 <div class="key"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.6 4.6 1.9 7.1L12 17.1 5.7 21l1.9-7.1L2 9.3l7.4-.4z" fill="#C49A52"/></svg><div><b>Ключевое:</b> никакой подготовки не нужно. Если вы ни разу не медитировали и давно не ходили пешком, всё равно справитесь.</div></div>
 </div>
 <div class="why" style="margin-top:28px">
-<div><span class="num">1</span><h3>Экспатам</h3><p>Новые знакомства среди своих и место, где можно выдохнуть после переезда.</p></div>
-<div><span class="num">2</span><h3>Удалёнщикам</h3><p>День без ноутбука и созвонов. Глаза и голова отдыхают от экрана.</p></div>
-<div><span class="num">3</span><h3>Туристам</h3><p>Красивые места рядом с Нячангом, куда сами вы вряд ли доберётесь.</p></div>
+<div><h3>Экспатам</h3><p>Новые знакомства среди своих и место, где можно выдохнуть после переезда.</p></div>
+<div><h3>Удалёнщикам</h3><p>День без ноутбука и созвонов. Глаза и голова отдыхают от экрана.</p></div>
+<div><h3>Туристам</h3><p>Красивые места рядом с Нячангом, куда сами вы вряд ли доберётесь.</p></div>
 </div>
 </div></section>
 
-<section id="gain" style="padding-top:0"><div class="wrap">
+<section id="gain" style="padding-top:36px"><div class="wrap">
 <h2>Что вы получите</h2>
-<p class="lead">Один день, после которого в городе становится легче. Вот что остаётся с вами после выезда.</p>
+<p class="lead">Один день, как маленький отпуск. Вот что остаётся с вами после выезда.</p>
 <div class="why" style="margin-top:22px">
-<div><span class="num">1</span><h3>Тишину в голове</h3><p>Целый день без экрана, задач и новостей. Внимание возвращается к телу, дыханию и звукам вокруг.</p></div>
-<div><span class="num">2</span><h3>Практики, которые можно забрать домой</h3><p>Дыхание, тихая ходьба, медитация на звук. Простые вещи, к которым можно вернуться в любой день в Нячанге.</p></div>
-<div><span class="num">3</span><h3>Своих людей рядом</h3><p>Небольшая группа экспатов, удалёнщиков и путешественников, которым тоже нужна пауза.</p></div>
-<div><span class="num">4</span><h3>Красивые места без хлопот</h3><p>Водопады и ручьи в часе от города. Маршрут, время и программу дня продумывает ведущий.</p></div>
+<div><h3>Тишина в голове</h3><p>Целый день без экрана, задач и новостей. Мысли затихают, внимание возвращается к телу, дыханию и звукам вокруг.</p></div>
+<div><h3>Свои люди рядом</h3><p>Небольшая группа экспатов, удалёнщиков и путешественников, которым тоже нужна пауза. Новые знакомства и друзья: открытые люди, готовые к приключениям. Здесь легко почувствовать, что вы не одни.</p></div>
+<div><h3>Красивые места</h3><p>Вы увидите Нячанг с другой стороны: водопады, горы и чистая вода в часе от города. Наполнение красотой и силой природы, которое остаётся с вами надолго, и много живых фото на память.</p></div>
+<div><h3>Инструменты для работы со своим состоянием</h3><p>Вы научитесь сами возвращать себе спокойствие.</p><p class="fine">Практики и техники, которые помогают быстро успокоиться, когда накрывает тревога.</p></div>
 </div>
 <div class="cta-row"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
 </div></section>
 
-<section class="journey-head" id="path"><div class="wrap"><h2>Как проходит день</h2><p>Четыре части одного дня. Каждая сама по себе практика: дорога, тропа, вода и тишина.</p></div></section>
-<div class="journey"><section class="chap r" style="background-image:url(img/gory.jpg)"><div class="in"><span class="n">01</span><div><h2>Едем в горы</h2><p>Полчаса-час из Нячанга. За окном зелёные склоны, последние минуты в машине без разговоров.</p></div></div></section><section class="chap " style="background-image:url(img/tropa.jpg)"><div class="in"><span class="n">02</span><div><h2>Идём молча</h2><p>Шаги, дыхание, звуки леса и воды. Телефон в режиме полёта. Это первая медитация дня.</p></div></div></section><section class="chap r" style="background-image:url(img/baho.jpg)"><div class="in"><span class="n">03</span><div><h2>Садимся у водопада</h2><p>Двадцать минут слушаем воду и тело. Потом купание, каяки, отдых в тени.</p></div></div></section><section class="chap " style="background-image:url(img/praktika.jpg)"><div class="in"><span class="n">04</span><div><h2>Возвращаемся в себя</h2><p>Короткая работа с внутренним состоянием, пара минут в блокноте и круг: с чем каждый уезжает домой.</p></div></div></section></div>
+<div class="journey" id="path"><section class="chap r" style="background-image:url(img/gory.jpg)"><div class="in"><div><h2><span class="n">01</span>Выезжаем на природу</h2><p>Полчаса-час из Нячанга в горы. Город с его шумом и делами остаётся позади, и уже по дороге становится легче дышать.</p></div></div></section><section class="chap " style="background-image:url(img/tropa.jpg)"><div class="in"><div><h2><span class="n">02</span>Гуляем и любуемся видами</h2><p>Идём к воде в медитации при ходьбе: шаги, дыхание, звуки леса. Голова отдыхает от мыслей, глаза от экрана.</p></div></div></section><section class="chap r" style="background-image:url(img/baho.jpg)"><div class="in"><div><h2><span class="n">03</span>Практики у водопада</h2><p>Медитируем под шум воды, потом купаемся в прохладных озёрах. Здесь приходит то самое глубокое спокойствие.</p></div></div></section><section class="chap " style="background-image:url(img/praktika.jpg)"><div class="in"><div><h2><span class="n">04</span>Обед и дорога домой</h2><p>Спокойный обед на природе и круг: каждый делится, с чем уезжает. Домой возвращаетесь отдохнувшим и с ясной головой.</p></div></div></section></div>
 
-<section id="routes" style="padding-top:10px"><div class="wrap">
+<section id="routes"><div class="wrap">
 <h2>Куда поедем</h2>
 <div class="first"><h3>Первый, пилотный поход: водопад Ба Хо</h3>
 <p>Самый простой маршрут для начала: короткая дорога, лёгкий путь к воде, можно купаться.</p>
 <ul class="tick" style="color:#EDE7F3;margin:0 0 14px">
 <li>Дорога: ~25 км на север, 30–45 минут на байке.</li>
 <li>Пешком: около 15–20 минут до первого озера.</li>
-<li>Вход в комплекс: 185 000 ₫, в билет входят каяки и SUP.</li>
+<li>Вход в комплекс: 185 000 ₫, каждый оплачивает сам, отдельно от цены похода.</li>
 <li>Купание в озёрах, есть кафе и тень.</li>
 </ul>
 <p><b>Стоимость пилотного похода: 300 000 ₫ (около $11).</b> Дату сообщим в боте.</p>
@@ -233,12 +240,13 @@ footer a{overflow-wrap:anywhere}
 <section id="om"><div class="wrap om">
 <img src="img/om.jpg" alt="Артём Ершов сидит на полу у окна в свободной светлой одежде">
 <div>
-<h2>Практику ведёт Артём Ершов</h2>
-<p class="lead">Психолог и преподаватель медитации, больше 11 лет практики. Живу в Нячанге и вожу группы туда, где самому становится тихо.</p>
+<p class="eyebrow om-tag">Проводник</p>
+<h2>Артём Ершов</h2>
+<p class="om-role">Психолог, преподаватель медитации</p>
+<p class="lead">Вожу группы туда, где внутри становится тихо.</p>
 <ul class="tick">
-<li>Практики простые: дыхание, внимание к звукам, тело, работа с внутренним состоянием.</li>
-<li>Никто не заставляет говорить о личном. Можно просто быть рядом.</li>
-<li>Темп задаёт самый медленный участник группы.</li>
+<li>Практики: дыхание, внимание к звукам, осознанность тела, работа с внутренним состоянием.</li>
+<li>Темп задаёт самый медленный участник, мы никого не теряем.</li>
 </ul>
 <div class="cta-row"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
 </div>
@@ -268,7 +276,7 @@ footer a{overflow-wrap:anywhere}
 
 <section id="safe" class="safe"><div class="wrap">
 <h2>Безопасность</h2>
-<div class="key" style="margin-bottom:18px"><div><b>Только для взрослых:</b> детей на выезды не берём.</div></div>
+<div class="key" style="margin-bottom:18px"><div><b>С 14 лет.</b> Маленьких детей не берём.</div></div>
 <p class="lead" style="color:var(--ink)">Сейчас конец сезона дождей. После ливней вода мутная, течение сильнее, камни скользкие. От этого зависит, едем или переносим.</p>
 <div class="cols">
 <ul class="tick">
@@ -304,7 +312,7 @@ const routes=[
 {n:"Водопад Ба Хо",img:"img/baho.jpg",cr:"Tycho, CC BY-SA 3.0",tag:"Лучший старт",top:1,lvl:1,
 road:"~25 км на север, у Ниньхоа. 30–45 минут на машине или байке по трассе 1A, последний участок грунтовый.",
 walk:"~1,4 км до первого озера, 15–20 минут: сначала около 1 км мощёной дорожки, потом камни. До второго и третьего озера ещё по ~300 м по скалам с верёвками.",
-fee:"185 000 VND взрослый, дети 1–1,2 м 85 000, ниже 1 м бесплатно. В билет входят каяки, SUP и бутылка воды.",
+fee:"185 000 VND взрослый, дети 1–1,2 м 85 000, ниже 1 м бесплатно. ",
 hours:"Ежедневно 8:00–16:30.",
 swim:"Да, в озёрах. Есть кафе, тенистые места для пикника, бесплатная парковка.",
 season:"Сухой сезон, примерно декабрь–апрель: вода чище и спокойнее. После дождей водопад мощнее, но вода мутная.",
