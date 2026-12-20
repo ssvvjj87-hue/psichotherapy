@@ -6,7 +6,7 @@
 <title>Трансформационные походы</title>
 <meta name="claude:search" content="Лендинг трансформационных походов: однодневные выезды из Нячанга к водопадам и рекам с медитацией и практиками осознанности. Большое фото водопада на первом экране с текстом на тёмной подложке, главы дня на фото, карточки маршрутов с фото, программа, ведущий, что взять и безопасность. Похоже на сайт ретрита или туристического похода.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Tenor+Sans&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#F8EFE6;--surface:#FFF9F3;--peach:#E9C9AE;--sand:#F1E2D2;--line:#E4D3C2;--plum:#3E2F66;--lav:#A996CC;--lav-ink:#6B5A9A;--gold:#C49A52;--gold-ink:#8A6A2E;--green:#4A6B43;--navy:#2E3A55;--ink:#3A3342;--muted:#6E6577;--on-dark:#FFF9F3}
 *{box-sizing:border-box;min-width:0}
@@ -121,6 +121,19 @@ ul.tick li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;hei
 .sos div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 18px}
 .sos b{font-family:"Playfair Display",serif;font-size:28px;color:var(--plum);display:block;line-height:1}
 
+
+.h5{position:relative;height:100svh;min-height:600px;max-height:1000px;background:#cfe0ec url(img/gory.jpg) 50% 100%/cover no-repeat;overflow:hidden}
+.h5::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,0) 55%,rgba(20,26,20,.55) 100%)}
+.h5-in{position:relative;z-index:1;height:100%;max-width:1320px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;justify-content:space-between}
+.h5-t{padding-top:clamp(90px,14vh,150px);width:min(100%,880px);color:#2a2346}
+.h5-t small{display:block;font:600 12px Montserrat,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#3E2F66;opacity:.75;margin-bottom:18px}
+.h5 h1{margin:0;font-family:"Tenor Sans",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.06em;line-height:.95;color:#2a2346}
+.h5 .fit{display:block;width:max-content;white-space:nowrap}
+.h5 .b{color:#FFFFFF;letter-spacing:.12em;text-shadow:0 2px 24px rgba(40,50,90,.35);margin-top:20px;margin-left:6px}
+.h5-bot{padding-bottom:40px;width:min(100%,420px)}
+.h5-bot p{margin:0 0 16px;color:#fff;font-size:17px;font-weight:500;text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.h5-bot .btn{display:block;text-align:center;border-radius:999px}
+@media(max-width:700px){.h5-bot{width:100%;padding-bottom:30px}.h5-bot p{text-align:center}.h5-t{padding-top:110px}.h5-in{padding:0 26px}}
 .hero-photo{position:relative;min-height:min(92vh,800px);display:flex;align-items:center;background:#2E3A55 url(img/baho.jpg?v=2) center 60%/cover no-repeat;color:var(--on-dark)}
 .hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(46,58,85,.88) 0%,rgba(46,58,85,.78) 40%,rgba(46,58,85,.35) 58%,rgba(46,58,85,.08) 75%,rgba(46,58,85,0) 100%)}
 @media(max-width:760px){.hero-photo::after{background:linear-gradient(180deg,rgba(46,58,85,.35) 0%,rgba(46,58,85,.6) 45%,rgba(46,58,85,.9) 100%)}}
@@ -194,12 +207,11 @@ footer a{overflow-wrap:anywhere}
 <nav aria-label="Разделы"><div class="wrap">
 <a href="#who">Для кого</a><a href="#gain">Что вы получите</a><a href="#path">Как проходит день</a><a href="#routes">Маршруты</a><a href="#om">Ведущий</a><a class="btn small" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a>
 </div></nav>
-<header class="hero-photo">
-<div class="hero-in"><div class="box">
-<h1>Трансформационные походы</h1>
-<p class="lede">Однодневные походы из Нячанга, после которых вы возвращаетесь в город как из отпуска. Лёгкие прогулки, тишина природы, практики осознанности и простые способы снять напряжение.</p>
-<div class="cta-row"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
-</div></div>
+<header class="h5">
+<div class="h5-in">
+<div class="h5-t"><small>один день в горах</small><h1><span class="fit">Трансформационные</span><span class="fit b">походы</span></h1></div>
+<div class="h5-bot"><p>Возвращаетесь в город как из отпуска</p><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
+</div>
 </header>
 
 <main>
@@ -317,6 +329,10 @@ const steps=[
 ];
 document.getElementById('steps').innerHTML=steps.map(s=>`<li><time>${s[0]}</time><div><h3>${s[1]}</h3><p>${s[2]}</p></div></li>`).join('');
 }
+</script>
+<script>
+(function(){function fit(){var box=document.querySelector('.h5-t');if(!box)return;box.querySelectorAll('.fit').forEach(function(el){var w=box.clientWidth-(el.classList.contains('b')?8:0);el.style.fontSize='100px';var r=el.scrollWidth;var fs=100*w/r;if(el.classList.contains('b'))fs=Math.min(fs,170);el.style.fontSize=fs+'px';});}
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);window.addEventListener('resize',fit);fit();})();
 </script>
 </body>
 </html>
