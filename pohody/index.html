@@ -201,6 +201,38 @@ footer ul{padding-left:1.2em}
 footer a{overflow-wrap:anywhere}
 @media(max-width:700px){section>.wrap>h2,.final h2{text-align:center}.journey h2,.journey p{text-align:center}.cta-row,.first .btn{text-align:center;display:block}.first .btn,.cta-row .btn{display:inline-block}.first{text-align:center}.first ul{text-align:left}}
 @media(max-width:480px){.hero-in{padding-left:16px;padding-right:16px}}
+
+/* === Стиль «Тишина» на всю страницу === */
+#who .lead-row{grid-template-columns:minmax(0,1fr);text-align:center}
+.ready{padding:40px 0 110px;text-align:center}
+.ready p{margin:0 auto;max-width:30em;font-family:"Tenor Sans",sans-serif;font-size:clamp(20px,2.4vw,26px);line-height:1.45;color:#2a2346;letter-spacing:.01em}
+h1,h2,h3{font-family:"Tenor Sans",Montserrat,sans-serif;font-weight:400}
+h2{text-transform:uppercase;letter-spacing:.06em;font-size:clamp(26px,3.6vw,44px);line-height:1.08;color:#2a2346;margin-bottom:26px}
+h3{letter-spacing:.02em;font-weight:400;color:#2a2346}
+section{padding:132px 0}
+@media(max-width:700px){section{padding:88px 0}}
+.lead{color:var(--muted);font-size:17px;line-height:1.75}
+.btn{border-radius:999px}
+.btn.small{border-radius:999px}
+.why div,.rrow,.key{box-shadow:none;border:1px solid rgba(62,47,102,.10);background:rgba(255,249,243,.7)}
+.why div{padding:30px 24px;border-radius:22px}
+.why h3{font-size:21px}
+.rrow{border-radius:24px}
+.rbody{padding:32px 34px}
+.rbody h3{font-size:24px;text-transform:uppercase;letter-spacing:.05em}
+.rbody .tag{background:transparent;border:1px solid rgba(62,47,102,.25);color:#3E2F66;font-weight:500;letter-spacing:.06em}
+.rbody .tag.top{background:#3E2F66;border-color:#3E2F66;color:#fff}
+.journey h2{font-family:"Tenor Sans",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:#fff;font-size:clamp(28px,4vw,46px)}
+.journey p{font-size:17px;line-height:1.7}
+.om h2,.om h2 a{text-transform:uppercase;letter-spacing:.06em}
+.om img{border-radius:28px}
+.steps h3{font-size:20px;text-transform:uppercase;letter-spacing:.05em}
+.note{opacity:.8}
+nav a{letter-spacing:.04em}
+.why h3,.rbody h3,.steps h3{font-family:"Tenor Sans",sans-serif;font-weight:400;-webkit-text-stroke:.7px currentColor;paint-order:stroke fill;letter-spacing:.03em}
+#gain{background:#EEDFCC}
+#gain .why div{background:#FFF9F3;border-color:rgba(62,47,102,.08)}
+#om{background:#EEDFCC}
 </style>
 </head>
 <body>
@@ -218,10 +250,8 @@ footer a{overflow-wrap:anywhere}
 <section id="who"><div class="wrap">
 <div class="lead-row">
 <div>
-<h2>Для тех, кто живёт у моря, а отдохнуть не получается</h2>
-<p class="lead">Вы переехали, работаете удалённо или приехали отдыхать, а голова всё равно в задачах и в телефоне. Один день у воды, без спешки и экрана, помогает вернуться в тело и в спокойное состояние.</p>
+<h2>Живёте у моря, а отдохнуть не получается?</h2>
 </div>
-<div class="key"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.9L22 9.3l-5.6 4.6 1.9 7.1L12 17.1 5.7 21l1.9-7.1L2 9.3l7.4-.4z" fill="#C49A52"/></svg><div><b>Ключевое:</b> никакой подготовки не нужно. Если вы ни разу не медитировали и давно не ходили пешком, всё равно справитесь.</div></div>
 </div>
 <div class="why" style="margin-top:28px">
 <div><h3>Экспатам</h3><p>Новые знакомства среди своих и место, где можно выдохнуть после переезда.</p></div>
@@ -230,9 +260,12 @@ footer a{overflow-wrap:anywhere}
 </div>
 </div></section>
 
-<section id="gain" style="padding-top:36px"><div class="wrap">
+
+
+<div class="journey" id="path"><section class="chap r" style="background-image:url(img/gory.jpg)"><div class="in"><div><h2>Выезжаем на природу</h2><p>Полчаса-час из Нячанга в горы. Город с его шумом и делами остаётся позади, и уже по дороге становится легче дышать.</p></div></div></section><section class="chap " style="background-image:url(img/tropa.jpg)"><div class="in"><div><h2>Гуляем и любуемся видами</h2><p>Идём к воде в медитации при ходьбе: шаги, дыхание, звуки леса. Голова отдыхает от мыслей, глаза от экрана.</p></div></div></section><section class="chap r" style="background-image:url(img/baho.jpg)"><div class="in"><div><h2>Практики у водопада</h2><p>Медитируем под шум воды, потом купаемся в прохладных озёрах. Здесь приходит то самое глубокое спокойствие.</p></div></div></section><section class="chap " style="background-image:url(img/praktika.jpg)"><div class="in"><div><h2>Обед и дорога домой</h2><p>Спокойный обед на природе и круг: каждый делится, с чем уезжает. Домой возвращаетесь отдохнувшим и с ясной головой.</p></div></div></section></div>
+
+<section id="gain"><div class="wrap">
 <h2 class="center">Что вы получите</h2>
-<p class="lead">Один день, как маленький отпуск. Вот что остаётся с вами после выезда.</p>
 <div class="why gain4" style="margin-top:22px">
 <div><h3>Тишина в голове</h3><p>Целый день без экрана и новостей. Мысли затихают, приходит покой.</p></div>
 <div><h3>Свои люди</h3><p>Небольшая группа экспатов и путешественников. Новые друзья, открытые к приключениям.</p></div>
@@ -241,8 +274,6 @@ footer a{overflow-wrap:anywhere}
 </div>
 <div class="cta-row cta-solo"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
 </div></section>
-
-<div class="journey" id="path"><section class="chap r" style="background-image:url(img/gory.jpg)"><div class="in"><div><h2>Выезжаем на природу</h2><p>Полчаса-час из Нячанга в горы. Город с его шумом и делами остаётся позади, и уже по дороге становится легче дышать.</p></div></div></section><section class="chap " style="background-image:url(img/tropa.jpg)"><div class="in"><div><h2>Гуляем и любуемся видами</h2><p>Идём к воде в медитации при ходьбе: шаги, дыхание, звуки леса. Голова отдыхает от мыслей, глаза от экрана.</p></div></div></section><section class="chap r" style="background-image:url(img/baho.jpg)"><div class="in"><div><h2>Практики у водопада</h2><p>Медитируем под шум воды, потом купаемся в прохладных озёрах. Здесь приходит то самое глубокое спокойствие.</p></div></div></section><section class="chap " style="background-image:url(img/praktika.jpg)"><div class="in"><div><h2>Обед и дорога домой</h2><p>Спокойный обед на природе и круг: каждый делится, с чем уезжает. Домой возвращаетесь отдохнувшим и с ясной головой.</p></div></div></section></div>
 
 <section id="routes"><div class="wrap">
 <h2 class="center">Куда поедем</h2>
@@ -274,6 +305,7 @@ footer a{overflow-wrap:anywhere}
 <div class="cta-row"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
 </div>
 </div></section>
+<section class="ready"><div class="wrap"><p>Никакой подготовки не нужно. Если вы ни разу не медитировали и давно не ходили пешком, всё равно справитесь.</p></div></section>
 
 
 
