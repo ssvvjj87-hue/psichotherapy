@@ -130,7 +130,11 @@ ul.tick li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;hei
 .journey-head h2{color:var(--on-dark)}
 .journey-head p{color:#E6E1EF;font-size:18px;max-width:40em;margin:0}
 
-footer{border-top:1px solid var(--line);padding:16px 0 24px;font-size:14px;color:var(--muted)}
+footer .cr{font-size:10px;color:var(--muted);opacity:.55}
+footer .cr summary{cursor:pointer;list-style:none;display:inline}
+footer .cr summary::-webkit-details-marker{display:none}
+footer .cr p{margin:4px 0 0}
+footer{padding:10px 0 14px;font-size:14px;color:var(--muted)}
 footer ul{padding-left:1.2em}
 footer a{overflow-wrap:anywhere}
 </style>
@@ -261,7 +265,7 @@ footer a{overflow-wrap:anywhere}
 </div></section>
 </main>
 
-<footer><div class="wrap"><p style="margin:0;font-size:12px">Фото: Tycho, pqthong0911, Dinh Ngoc Binh, Tho nau (Wikimedia Commons, CC BY / CC BY-SA), Unsplash (CC0).</p></div></footer>
+<footer><div class="wrap"><details class="cr"><summary>фото</summary><p>Tycho, pqthong0911, Dinh Ngoc Binh, Tho nau: Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Unsplash: CC0.</p></details></div></footer>
 
 <script>
 {
