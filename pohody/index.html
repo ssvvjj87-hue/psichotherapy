@@ -66,6 +66,12 @@ section{padding:88px 0}
 @media(max-width:600px){.why h3{min-height:0}}
 .why p{margin:0;font-size:15.5px}
 .why p.fine{margin-top:8px;font-size:13px;color:var(--muted)}
+.gain4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gain4 div{display:flex;flex-direction:column}
+.gain4 p{text-align:center}
+.gain4 h3{min-height:2.5em}
+@media(max-width:1000px){.gain4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gain4{grid-template-columns:minmax(0,1fr)}.gain4 div{min-height:150px;justify-content:center}.gain4 h3{min-height:0}}
 .num{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:999px;background:var(--plum);color:var(--on-dark);font-family:"Playfair Display",serif;font-weight:600;font-size:18px;margin-bottom:10px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 6px 24px rgba(62,47,102,.08)}
@@ -201,11 +207,11 @@ footer a{overflow-wrap:anywhere}
 <section id="gain" style="padding-top:36px"><div class="wrap">
 <h2 class="center">Что вы получите</h2>
 <p class="lead">Один день, как маленький отпуск. Вот что остаётся с вами после выезда.</p>
-<div class="why" style="margin-top:22px">
-<div><h3>Тишина в голове</h3><p>Целый день без экрана, задач и новостей. Мысли затихают, внимание возвращается к телу, дыханию и звукам вокруг.</p></div>
-<div><h3>Свои люди</h3><p>Небольшая группа экспатов, удалёнщиков и путешественников, которым тоже нужна пауза. Новые знакомства и друзья: открытые люди, готовые к приключениям. Здесь легко почувствовать, что вы не одни.</p></div>
-<div><h3>Красивые места</h3><p>Вы увидите Нячанг с другой стороны: водопады, горы и чистая вода в часе от города. Наполнение красотой и силой природы, которое остаётся с вами надолго, и много живых фото на память.</p></div>
-<div><h3>Метод для работы с состоянием</h3><p>Вы научитесь сами возвращать себе спокойствие.</p><p class="fine">Практики и техники, которые помогают быстро успокоиться, когда накрывает тревога.</p></div>
+<div class="why gain4" style="margin-top:22px">
+<div><h3>Тишина в голове</h3><p>Целый день без экрана и новостей. Мысли затихают, приходит покой.</p></div>
+<div><h3>Свои люди</h3><p>Небольшая группа экспатов и путешественников. Новые друзья, открытые к приключениям.</p></div>
+<div><h3>Красивые места</h3><p>Нячанг с другой стороны: водопады и горы. Наполнение силой природы.</p></div>
+<div><h3>Метод для работы с состоянием</h3><p>Простые практики, которые быстро возвращают спокойствие, когда накрывает тревога.</p></div>
 </div>
 <div class="cta-row cta-solo"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
 </div></section>
