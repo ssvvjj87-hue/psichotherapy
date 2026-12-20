@@ -32,7 +32,18 @@ nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
 nav a{flex:none;text-decoration:none;padding:8px 14px;border-radius:999px;font-weight:600;font-size:15px;color:var(--plum)}
 @media(min-width:1000px){nav .wrap{justify-content:center}}
 nav a:hover,nav a:focus-visible{background:var(--peach);outline:none}
-@media(max-width:900px){nav{position:static}}
+.btn{display:inline-block;background:var(--gold);color:#fff;text-decoration:none;font-weight:700;font-size:16px;padding:13px 26px;border-radius:999px;box-shadow:0 6px 20px rgba(62,47,102,.18)}
+.btn:hover,.btn:focus-visible{background:var(--gold-ink);outline:none}
+.btn.small{font-size:14px;padding:8px 16px;box-shadow:none}
+nav .wrap{align-items:center}
+nav .wrap .btn.small{margin-left:auto;flex:none}
+.cta-row{margin-top:26px}
+.first{background:var(--plum);color:var(--on-dark);border-radius:18px;padding:22px 24px;margin:6px 0 26px}
+.first h3{color:var(--on-dark);margin:0 0 6px;font-size:22px}
+.first p{margin:0 0 14px;color:#EDE7F3}
+.final{background:var(--plum);color:var(--on-dark);text-align:left}
+.final h2{color:var(--on-dark)}
+.final p{color:#EDE7F3;max-width:36em}
 section{padding:52px 0}
 .lead{font-size:18px;color:var(--muted);max-width:44em;margin:0 0 24px}
 .note{font-size:14px;color:var(--muted)}
@@ -140,17 +151,18 @@ footer a{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
+<nav aria-label="Разделы"><div class="wrap">
+<a href="#who">Для кого</a><a href="#gain">Что вы получите</a><a href="#path">Как проходит день</a><a href="#routes">Маршруты</a><a href="#day">Программа дня</a><a href="#om">Ведущий</a><a href="#bring">Что взять</a><a href="#go">Как доехать</a><a href="#safe">Безопасность</a><a class="btn small" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a>
+</div></nav>
 <header class="hero-photo">
 <div class="hero-in"><div class="box">
-<span class="eyebrow">Нячанг · выезды на один день</span>
+<span class="eyebrow">Нячанг · раз в неделю, по воскресеньям</span>
 <h1>Трансформационные походы</h1>
 <p class="lede">Однодневные выезды из Нячанга к водопадам, рекам и горам. Лёгкая прогулка, тишина у воды и практики осознанности. Один день на природе, после которого вы возвращаетесь в город спокойнее и ближе к себе.</p>
-<div class="chips"><span>1 день</span><span>лёгкая тропа</span><span>медитация у воды</span><span>купание</span></div>
+<div class="chips"><span>по воскресеньям</span><span>1 день</span><span>лёгкая тропа</span><span>медитация у воды</span><span>купание</span></div>
+<div class="cta-row"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
 </div></div>
 </header>
-<nav aria-label="Разделы"><div class="wrap">
-<a href="#who">Для кого</a><a href="#gain">Что вы получите</a><a href="#path">Как проходит день</a><a href="#routes">Маршруты</a><a href="#day">Программа дня</a><a href="#om">Ведущий</a><a href="#bring">Что взять</a><a href="#safe">Безопасность</a>
-</div></nav>
 
 <main>
 <section id="who"><div class="wrap">
@@ -177,6 +189,7 @@ footer a{overflow-wrap:anywhere}
 <div><span class="num">3</span><h3>Своих людей рядом</h3><p>Небольшая группа экспатов, удалёнщиков и путешественников, которым тоже нужна пауза.</p></div>
 <div><span class="num">4</span><h3>Красивые места без хлопот</h3><p>Водопады и ручьи в часе от города. Маршрут, время и программу дня продумывает ведущий.</p></div>
 </div>
+<div class="cta-row"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
 </div></section>
 
 <section class="journey-head" id="path"><div class="wrap"><h2>Как проходит день</h2><p>Четыре части одного дня. Каждая сама по себе практика: дорога, тропа, вода и тишина.</p></div></section>
@@ -184,7 +197,8 @@ footer a{overflow-wrap:anywhere}
 
 <section id="routes" style="padding-top:10px"><div class="wrap">
 <h2>Куда поедем</h2>
-<p class="lead">Шесть мест в радиусе часа-полутора от Нячанга. Для первых выездов лучше всего подходят первые три: короткая дорога, лёгкий путь к воде, можно купаться.</p>
+<div class="first"><h3>Первый поход: одно место</h3><p>Начинаем с одного места. Какое именно, дату и стоимость сообщим в боте перед выездом.</p><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
+<p class="lead">Места, из которых выбираем: все в радиусе часа-полутора от Нячанга, с лёгкой дорогой к воде и купанием.</p>
 <div class="bars" aria-label="Расстояние от Нячанга">
 <div class="bar">Ба Хо<span style="width:42%">~25 км, север</span></div>
 <div class="bar">Суой Тиен<span style="width:42%">~25 км, юго-запад</span></div>
@@ -215,11 +229,11 @@ footer a{overflow-wrap:anywhere}
 <li>Никто не заставляет говорить о личном. Можно просто быть рядом.</li>
 <li>Темп задаёт самый медленный участник группы.</li>
 </ul>
+<div class="cta-row"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
 </div>
 </div></section>
 
-<section id="bring" style="background:var(--surface)"><div class="wrap cols">
-<div>
+<section id="bring" style="background:var(--surface)"><div class="wrap">
 <h2>Что взять</h2>
 <ul class="tick">
 <li>Закрытая обувь с цепкой подошвой или спортивные сандалии с ремешками. Шлёпанцы на камнях опасны.</li>
@@ -230,26 +244,27 @@ footer a{overflow-wrap:anywhere}
 <li>Наличные донги: на входе и в кафе карта может не пройти.</li>
 <li>Лёгкий коврик или сидушка и блокнот с ручкой.</li>
 </ul>
-</div>
-<div>
-<h2>Как ехать</h2>
+</div></section>
+
+<section id="go"><div class="wrap">
+<h2>Как доехать</h2>
 <ul class="tick">
 <li>Байк: самый частый вариант, до Ба Хо около 30–45 минут. Последний участок там грунтовый и с ямами.</li>
 <li>Машина или микроавтобус на группу: удобнее всего, водитель ждёт на парковке.</li>
 <li>Такси через приложение: туда легко, обратно поймать машину у водопада бывает трудно, поэтому время договариваем заранее.</li>
 <li>Городской автобус до Ба Хо не подходит: от остановки ещё около 3,5 км пешком.</li>
 </ul>
-</div>
 </div></section>
 
 <section id="safe" class="safe"><div class="wrap">
 <h2>Безопасность</h2>
+<div class="key" style="margin-bottom:18px"><div><b>Только для взрослых:</b> детей на выезды не берём.</div></div>
 <p class="lead" style="color:var(--ink)">Сейчас конец сезона дождей. После ливней вода мутная, течение сильнее, камни скользкие. От этого зависит, едем или переносим.</p>
 <div class="cols">
 <ul class="tick">
 <li>Накануне смотрим прогноз. Если шли сильные дожди, не купаемся у водопадов и выбираем спокойный ручей или переносим выезд.</li>
 <li>Перил и ограждений на тропах нет, только верёвки и стрелки. Идём в своём темпе.</li>
-<li>Выше первого озера на Ба Хо поднимаются только уверенные взрослые и не поодиночке. Детям и тем, кому тяжело на неровной земле, лучше остаться у первого озера.</li>
+<li>Выше первого озера на Ба Хо поднимаются только уверенные взрослые и не поодиночке. Тем, кому тяжело на неровной земле, лучше остаться у первого озера.</li>
 <li>Прыжки со скал по желанию и на свою ответственность, только после того, как проверили глубину.</li>
 </ul>
 <ul class="tick">
@@ -264,6 +279,12 @@ footer a{overflow-wrap:anywhere}
 <div class="sos"><div><b>115</b>скорая</div><div><b>113</b>полиция</div><div><b>114</b>пожарные и спасатели</div></div>
 </div></section>
 </main>
+
+<section class="final"><div class="wrap">
+<h2>Присоединяйтесь к первому походу</h2>
+<p>Раз в неделю, по воскресеньям. Записаться можно через Telegram-бота.</p>
+<div class="cta-row"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
+</div></section>
 
 <footer><div class="wrap"><details class="cr"><summary>фото</summary><p>Tycho, pqthong0911, Dinh Ngoc Binh, Tho nau: Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Unsplash: CC0.</p></details></div></footer>
 
@@ -309,15 +330,7 @@ fee:"200 000 VND: водопад, горячие источники, шоу. П�
 hours:"Точных часов нет. После 15:00 многое может быть закрыто.",
 swim:"Да, в реке под водопадом и в горячих источниках.",
 season:"По одному источнику, март–сентябрь.",
-warn:"Много развлечений и шоу с животными. Для тишины и практик подходит хуже остальных."},
-{n:"Остров Хоа Лан",img:"img/mangry.jpg",tag:"Только с лодкой",no:1,lvl:1,
-road:"На север, к лагуне Нгафу, дальше лодкой от пристани. Источники дают разное расстояние.",
-walk:"Мост над манграми, каяки по мангровому лесу, тропа к водопадам Ток Тиен.",
-fee:"Свежих цен нет. Данные из статьи 2021 года, поэтому их нужно проверять.",
-hours:"Не указаны.",
-swim:"Есть пляж.",
-season:"Не указан.",
-warn:"Это организованная туристическая зона с переправой. Для самостоятельного выезда группы сложнее всего."}
+warn:"Много развлечений и шоу с животными. Для тишины и практик подходит хуже остальных."}
 ];
 const L=n=>'<span class="lvl" aria-label="сложность '+n+' из 3">'+[1,2,3].map(i=>'<i class="'+(i<=n?'on':'')+'"></i>').join('')+'</span>';
 document.getElementById('cards').innerHTML=routes.map(r=>`<article class="card">
@@ -343,7 +356,7 @@ const steps=[
 ["8:45","Медитация у водопада","20 минут сидя у воды: сначала внимание на дыхании, потом на звуке падающей воды, потом на теле."],
 ["9:15","Вода и свободное время","Купание, каяки, отдых в тени. Желающие идут к верхним озёрам вместе с опытным участником."],
 ["11:30","Осознанный обед","Первые десять минут едим молча и медленно, замечаем вкус, запах, насыщение."],
-["12:30","Практика с частями","Короткая работа с внутренним состоянием: что во мне устало, что хочет отдыха. Потом несколько минут пишем в блокнот."],
+["12:30","Психотерапевтическая практика","Короткая работа с внутренним состоянием: что во мне устало, что хочет отдыха. Потом несколько минут пишем в блокнот."],
 ["13:15","Тишина у воды","Последние 15 минут сидим каждый сам по себе, прощаемся с местом."],
 ["13:45","Круг завершения","Каждый говорит одним-двумя предложениями, с чем уезжает. Считаем группу и выходим к парковке."],
 ["15:00","Нячанг","Возвращаемся в город до жары и до закрытия комплекса."]
