@@ -73,7 +73,19 @@ section{padding:88px 0}
 @media(max-width:1000px){.gain4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.gain4{grid-template-columns:minmax(0,1fr)}.gain4 div{min-height:150px;justify-content:center}.gain4 h3{min-height:0}}
 .num{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:999px;background:var(--plum);color:var(--on-dark);font-family:"Playfair Display",serif;font-weight:600;font-size:18px;margin-bottom:10px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.cards{display:flex;flex-direction:column;gap:20px}
+.rrow{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr);background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 6px 24px rgba(62,47,102,.08);min-height:240px}
+.rph{background:var(--sand) center/cover no-repeat}
+.rbody{padding:24px 28px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.rbody h3{margin:0;font-size:24px}
+.rbody .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 12px;border-radius:999px;background:var(--sand);color:var(--plum);align-self:flex-start}
+.rbody .tag.top{background:var(--plum);color:var(--on-dark)}
+.rbody .tag.no{background:transparent;border:1px solid var(--line);color:var(--muted)}
+.rbody dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:4px 0 0}
+.rbody dt{font-weight:600;color:var(--muted)}
+.rbody dd{margin:0}
+@media(max-width:700px){.rrow{grid-template-columns:minmax(0,1fr)}.rph{height:190px}.rbody{padding:18px 20px}}
+
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:0 6px 24px rgba(62,47,102,.08)}
 .card .tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 12px;border-radius:999px;background:var(--sand);color:var(--plum);align-self:flex-start}
 .card .tag.top{background:var(--plum);color:var(--on-dark)}
@@ -239,7 +251,7 @@ footer a{overflow-wrap:anywhere}
 <div class="bar">Суой Мау<span style="width:100%">~60 км, запад</span></div>
 </div>
 <div class="cards" id="cards"></div>
-<p class="note" style="margin-top:18px">Цены и часы взяты из путеводителей и сайтов комплексов, проверено 20 декабря 2026. Они меняются, поэтому накануне выезда стоит уточнить на месте. Где источники молчат, так и написано.</p>
+<p class="note" style="margin-top:18px">Цены взяты из путеводителей и сайтов комплексов 20 декабря 2026. Накануне выезда уточняем на месте.</p>
 </div></section>
 
 
@@ -280,62 +292,27 @@ footer a{overflow-wrap:anywhere}
 <script>
 {
 const routes=[
-{n:"Водопад Ба Хо",img:"img/baho.jpg",cr:"Tycho, CC BY-SA 3.0",tag:"Лучший старт",top:1,lvl:1,
-road:"~25 км на север, у Ниньхоа. 30–45 минут на машине или байке по трассе 1A, последний участок грунтовый.",
-walk:"~1,4 км до первого озера, 15–20 минут: сначала около 1 км мощёной дорожки, потом камни. До второго и третьего озера ещё по ~300 м по скалам с верёвками.",
-fee:"185 000 VND взрослый, дети 1–1,2 м 85 000, ниже 1 м бесплатно. ",
-hours:"Ежедневно 8:00–16:30.",
-swim:"Да, в озёрах. Есть кафе, тенистые места для пикника, бесплатная парковка.",
-season:"Сухой сезон, примерно декабрь–апрель: вода чище и спокойнее. После дождей водопад мощнее, но вода мутная.",
-warn:"Перил нет, камни скользкие и под водой тоже. Третье озеро только для уверенных взрослых и не в одиночку."},
-{n:"Ручей Суой Тиен",img:"img/thacq3.jpg",tag:"Близко и просто",lvl:1,
-road:"~25 км на юго-запад. По трассе 1A в сторону Камрани, у развилки Суой Кат направо и ещё около 5 км по указателям.",
-walk:"Прогулка вверх по ручью между валунами и через лес. Длину и время источник не указывает.",
-fee:"110 000 VND взрослый, дети 1,2–1,4 м 70 000, ниже 1,2 м и люди от 70 лет бесплатно.",
-hours:"В источнике не указаны.",
-swim:"Да, прохладная чистая вода. Можно взять коврик и еду на пикник.",
-season:"Автор советует лето. Для нашего сезона данных нет.",
-warn:"Скользкие камни и обрывы, нужна обувь с хорошим сцеплением."},
-{n:"Ручей Суой Лать",img:"img/serene.jpg",tag:"Отдых у воды",lvl:1,
-road:"~30 км на запад, район Кханьвинь. Через Дьенкхань, у перекрёстка Каулунг направо в сторону Далата.",
-walk:"Скорее отдых в ручье, чем поход. Пешие маршруты источник не описывает.",
-fee:"Ориентировочно 150 000 VND, в цену входят парковка и обед.",
-hours:"Ориентировочно 5:00–22:30.",
-swim:"Да, чистая вода примерно по грудь, бамбуковые хижины посреди ручья.",
-season:"Не указан. Источник предупреждает о внезапных сильных дождях.",
-warn:"Перед выездом проверять прогноз. Хорошее место для долгой медитации и спокойного дня."},
-{n:"Водопад Суой Мау",img:"img/thacq1.jpg",tag:"Далеко, но красиво",lvl:2,
-road:"~60 км на запад, коммуна Кханьтхыонг. Около 6 км от развилки на дороге Кханьле — Далат. Дорога извилистая, ехать осторожно.",
-walk:"Длину пешей части источник не указывает.",
-fee:"Цену входа найти не удалось.",
-hours:"Не указаны.",
-swim:"Да, четыре каскада и бассейн около 150 м².",
-season:"Воды много даже в сухой сезон.",
-warn:"Долгая дорога: на сам водопад остаётся меньше времени."},
-{n:"Янг Бэй",img:"img/yangbay.jpg",cr:"pqthong0911, CC BY 3.0",tag:"Скорее парк",no:1,lvl:1,
-road:"40–50 км на юго-запад, около часа на байке или машине. Источники расходятся в расстоянии.",
-walk:"Ходьба между зонами парка, между ними ходит бесплатный тук-тук.",
-fee:"200 000 VND: водопад, горячие источники, шоу. Полотенце 30 000 отдельно.",
-hours:"Точных часов нет. После 15:00 многое может быть закрыто.",
-swim:"Да, в реке под водопадом и в горячих источниках.",
-season:"По одному источнику, март–сентябрь.",
-warn:"Много развлечений и шоу с животными. Для тишины и практик подходит хуже остальных."}
+{n:"Водопад Ба Хо",img:"img/baho.jpg",tag:"Лучший старт",top:1,lvl:1,road:"~25 км на север, 30–45 минут",walk:"15–20 минут до первого озера",fee:"185 000 ₫",swim:"Да, в озёрах, есть кафе"},
+{n:"Ручей Суой Тиен",img:"img/thacq3.jpg",tag:"Близко и просто",lvl:1,road:"~25 км на юго-запад",walk:"Прогулка вверх по ручью",fee:"110 000 ₫",swim:"Да, прохладная чистая вода"},
+{n:"Ручей Суой Лать",img:"img/serene.jpg",tag:"Отдых у воды",lvl:1,road:"~30 км на запад",walk:"Почти без ходьбы",fee:"~150 000 ₫, с обедом",swim:"Да, вода по грудь"},
+{n:"Водопад Суой Мау",img:"img/thacq1.jpg",tag:"Далеко, но красиво",lvl:2,road:"~60 км на запад, дорога извилистая",walk:"Не указано",fee:"Уточняем",swim:"Да, четыре каскада"},
+{n:"Янг Бэй",img:"img/yangbay.jpg",tag:"Скорее парк",no:1,lvl:1,road:"40–50 км, около часа",walk:"По парку, есть тук-тук",fee:"200 000 ₫",swim:"Да, река и горячие источники"}
 ];
 const L=n=>'<span class="lvl" aria-label="сложность '+n+' из 3">'+[1,2,3].map(i=>'<i class="'+(i<=n?'on':'')+'"></i>').join('')+'</span>';
-document.getElementById('cards').innerHTML=routes.map(r=>`<article class="card">
-<div class="ph" style="background-image:url(${r.img})"></div>
+document.getElementById('cards').innerHTML=routes.map(r=>`<article class="rrow">
+<div class="rph" style="background-image:url(${r.img})"></div>
+<div class="rbody">
 <span class="tag${r.top?' top':''}${r.no?' no':''}">${r.tag}</span>
 <h3>${r.n}${L(r.lvl)}</h3>
 <dl>
 <dt>Дорога</dt><dd>${r.road}</dd>
 <dt>Пешком</dt><dd>${r.walk}</dd>
 <dt>Вход</dt><dd>${r.fee}</dd>
-<dt>Часы</dt><dd>${r.hours}</dd>
 <dt>Купание</dt><dd>${r.swim}</dd>
-<dt>Сезон</dt><dd>${r.season}</dd>
 </dl>
-<p class="warn">${r.warn}</p>
+</div>
 </article>`).join('');
+
 
 const steps=[
 ["7:15","Сбор в городе","Знакомимся, проверяем обувь и воду, договариваемся о правилах дня: свой темп, телефоны в режиме полёта на тихих отрезках."],
