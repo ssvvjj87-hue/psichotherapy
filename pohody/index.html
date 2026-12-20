@@ -260,6 +260,23 @@ nav a{font-size:13px;padding:6px 9px}
 
 /* Слоган первого экрана по центру над кнопкой */
 .h5-bot p{text-align:center}
+
+/* Частые вопросы: аккордеон */
+#faq h2{text-align:center}
+.faq{max-width:820px;margin:40px auto 0;border-top:1px solid var(--line)}
+.qa{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 4px;font-family:"Tenor Sans",sans-serif;font-size:clamp(17px,1.6vw,20px);letter-spacing:.02em;color:#2a2346;-webkit-text-stroke:.5px currentColor}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";flex:none;width:34px;height:34px;border:1px solid rgba(42,35,70,.25);border-radius:50%;display:grid;place-items:center;font:300 22px/1 Montserrat,sans-serif;color:#D9692E;transition:transform .2s}
+.qa[open] summary::after{transform:rotate(45deg)}
+.qa summary:hover::after,.qa summary:focus-visible::after{background:#D9692E;color:#fff;border-color:#D9692E}
+.qa summary:focus-visible{outline:none}
+.ans{padding:0 50px 22px 4px}
+.ans p,.ans li{margin:0 0 8px}
+.ans ul{margin:0;padding-left:20px}
+@media(max-width:700px){.ans{padding-right:4px}.qa summary{padding:18px 2px}}
+
+.ready .cta-row{margin-top:28px;text-align:center}
 </style>
 </head>
 <body>
@@ -294,26 +311,24 @@ nav a{font-size:13px;padding:6px 9px}
 <section id="gain"><div class="wrap">
 <h2 class="center">Что вы получите</h2>
 <div class="why gain4" style="margin-top:22px">
-<div><h3>Тишина в голове</h3><p>Целый день без экрана и новостей. Мысли затихают, приходит покой.</p></div>
-<div><h3>Свои люди</h3><p>Небольшая группа экспатов и путешественников. Новые друзья, открытые к приключениям.</p></div>
-<div><h3>Красивые места</h3><p>Нячанг с другой стороны: водопады и горы. Наполнение силой природы.</p></div>
-<div><h3>Метод для работы с состоянием</h3><p>Простые практики, которые быстро возвращают спокойствие, когда накрывает тревога.</p></div>
+<div><h3>Перезагрузка</h3><p>Повод выбраться из дома. День без экрана и дел, отдыхаете как в отпуске.</p></div>
+<div><h3>Новые знакомства</h3><p>Небольшая группа экспатов и путешественников. Новые друзья, открытые к приключениям.</p></div>
+<div><h3>Красивые места</h3><p>Новые места рядом с Нячангом: водопады и горы. И красивые фото на память.</p></div>
+<div><h3>Спокойствие</h3><p>Дыхание и тишина у воды. Тело отпускает напряжение, голова отдыхает.</p></div>
 </div>
 <div class="cta-row cta-solo"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
 </div></section>
 
 <section id="routes"><div class="wrap">
 <h2 class="center">Куда поедем</h2>
-<p class="lead center-lead">Возраст: с 14 лет, маленьких детей не берём. Дату ближайшего выезда сообщим в боте.</p>
+<p class="lead center-lead">Дату ближайшего выезда сообщим в боте.</p>
 <div class="cards" id="cards"></div>
-<p class="note" style="margin-top:18px">Цены взяты из путеводителей и сайтов комплексов 20 декабря 2026. Накануне выезда уточняем на месте.</p>
-</div></section>
+<div class="cta-row cta-solo"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div></div></section>
 
 
 
 <section id="day" class="day-photo"><div class="wrap">
 <h2>Пример программы дня</h2>
-<p class="lead">На примере Ба Хо: комплекс открыт с 8:00 до 16:30. Время местное, для других мест сдвигается на дорогу.</p>
 <ol class="steps" id="steps"></ol>
 <p class="note">Длительность практик примерная, по самочувствию группы. Для новой группы тихие отрезки можно сделать короче.</p>
 </div></section>
@@ -332,7 +347,18 @@ nav a{font-size:13px;padding:6px 9px}
 <div class="cta-row"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div>
 </div>
 </div></section>
-<section class="ready"><div class="wrap"><p>Никакой подготовки не нужно. Если вы ни разу не медитировали и давно не ходили пешком, всё равно справитесь.</p></div></section>
+<section id="faq"><div class="wrap">
+<h2>Частые вопросы</h2>
+<div class="faq">
+<details class="qa"><summary>Входит ли обед в стоимость?</summary><div class="ans"><p>Нет, обед в стоимость не входит. Возьмите с собой перекус. Если на месте есть кафе, возьмите наличные, чтобы там поесть.</p></div></details>
+<details class="qa"><summary>Что входит в стоимость похода?</summary><div class="ans"><p>Только организационный взнос. Дорогу, вход в парк и еду каждый оплачивает отдельно.</p></div></details>
+<details class="qa"><summary>Вход в парк оплачивается отдельно?</summary><div class="ans"><p>Да, каждый платит на входе сам. На Ба Хо вход примерно 185 000 ₫, цены других мест указаны в карточках маршрутов. Возьмите наличные донги. Цены могут немного меняться, это решают парки, не мы.</p></div></details>
+<details class="qa"><summary>Что взять с собой?</summary><div class="ans"><ul><li>Закрытую обувь с цепкой подошвой или спортивные сандалии с ремешками. В шлёпанцах на камнях опасно.</li><li>Купальник, полотенце, сменную одежду.</li><li>Герметичный пакет для телефона и документов.</li><li>Воду, 1,5–2 литра, и перекус.</li><li>Солнцезащитный крем, головной убор, средство от комаров.</li><li>Наличные донги.</li><li>Лёгкий коврик или сидушку, блокнот и ручку.</li></ul></div></details>
+<details class="qa"><summary>Как добраться до места встречи?</summary><div class="ans"><p>Каждый едет сам, встречаемся на месте. Можно на байке, можно на такси. От Нячанга 30–60 минут, последний участок бывает грунтовым. Обратную машину лучше заказать заранее: у водопада её бывает непросто поймать. Точку встречи и время пришлём в боте.</p></div></details>
+<details class="qa"><summary>С какого возраста можно?</summary><div class="ans"><p>Только взрослые, с 19 лет.</p></div></details>
+<details class="qa"><summary>А если пойдут дожди?</summary><div class="ans"><p>Накануне смотрим прогноз. После сильных ливней вода мутная и камни скользкие, поэтому не купаемся у водопадов, выбираем спокойное место или переносим выезд. Темп задаёт самый медленный участник, ведущий считает группу на каждой остановке.</p></div></details>
+</div></div></section>
+<section class="ready"><div class="wrap"><p>Никакой подготовки не нужно. Если вы ни разу не медитировали и давно не ходили пешком, всё равно справитесь.</p><div class="cta-row cta-solo"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div></div></section>
 
 
 
@@ -368,7 +394,6 @@ document.getElementById('cards').innerHTML=routes.map(r=>`<article class="rrow">
 <dt>Купание</dt><dd>${r.swim}</dd>
 <dt>Поход</dt><dd>${r.price||"Цену сообщим в боте"}</dd>
 </dl>
-<a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a>
 </div>
 </article>`).join('');
 
