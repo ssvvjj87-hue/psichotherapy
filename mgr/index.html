@@ -123,7 +123,7 @@ ul.tick li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;hei
 .sos b{font-family:"Playfair Display",serif;font-size:28px;color:var(--plum);display:block;line-height:1}
 
 
-.h5{position:relative;height:100svh;min-height:600px;max-height:1000px;background:#cfe0ec url(img/krug-dobrodom.jpg) 28% 50%/cover no-repeat;overflow:hidden}
+.h5{position:relative;height:100svh;min-height:600px;max-height:1000px;background:#cfe0ec url(img/rastyazhka-hero.jpg) 42% 50%/cover no-repeat;overflow:hidden}
 .h5::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,0) 55%,rgba(20,26,20,.55) 100%)}
 .h5-in{position:relative;z-index:1;height:100%;max-width:1320px;margin:0 auto;padding:0 24px;display:flex;flex-direction:column;justify-content:space-between}
 .h5-t{padding-top:clamp(90px,14vh,150px);width:min(100%,880px);color:#2a2346}
@@ -279,7 +279,8 @@ nav a{font-size:13px;padding:6px 9px}
 
 .ready .cta-row{margin-top:28px;text-align:center}
 /* МГР */
-.mgr-hero{background-position:28% 50%}
+.mgr-hero{background-position:42% 50%}
+@media(min-width:701px) and (min-aspect-ratio:4/3){.mgr-hero{background-size:135% auto;background-position:0 38%}}
 .mgr-hero::after{background:linear-gradient(90deg,rgba(42,35,70,.72) 0%,rgba(42,35,70,.45) 38%,rgba(42,35,70,0) 62%),linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(20,26,20,.5) 100%)}
 .mgr-hero .h5-t{color:#fff;width:min(100%,640px)}
 .mgr-hero .h5-t small{color:#E2C58E;opacity:1}
@@ -352,6 +353,7 @@ nav .wrap{overflow:visible}
 
 /* v8: ровные отступы, прямой шрифт вместо курсива, без висячих слов */
 .journey-head{padding:0 0 56px}
+.journey-head .jh-photo{display:block;width:100%;max-width:1040px;aspect-ratio:16/9;object-fit:cover;border-radius:24px;margin:34px auto 0}
 .journey-head p{font-family:Montserrat,sans-serif;font-style:normal;font-weight:500;font-size:clamp(17px,1.8vw,19px);line-height:1.6;color:var(--ink);max-width:36em;text-wrap:balance}
 .quote{font-family:Montserrat,sans-serif;font-style:normal;font-weight:500}
 h1,h2,h3{text-wrap:balance}
@@ -395,9 +397,9 @@ p,.lead{text-wrap:pretty}
 </div>
 </div></section>
 
-<div class="journey-head"><div class="wrap"><h2>Что в программе</h2><p>Начинаем со знакомства и короткой теории: как работает медитация и почему тело держит напряжение. Дальше четыре практики, одна за другой.</p></div></div>
+<div class="journey-head"><div class="wrap"><h2>Что в программе</h2><p>Начинаем со знакомства и короткой теории: как работает медитация и почему тело держит напряжение. Дальше четыре практики, одна за другой.</p><img class="jh-photo" src="img/krug-dobrodom.jpg" alt="Знакомство в кругу у окна в ДоброДоме" loading="lazy"></div></div>
 <div class="journey" id="path">
-<section class="chap r" style="background-image:url(img/rastyazhka-dobrodom.jpg);background-position:center 55%"><div class="in"><div><h2>Телесные упражнения</h2><p>Мягкие упражнения снимают зажимы и возвращают чувствительность телу.</p></div></div></section>
+<section class="chap r" style="background-image:url(img/joga-kobra.jpg);background-position:center 22%"><div class="in"><div><h2>Телесные упражнения</h2><p>Мягкие упражнения снимают зажимы и возвращают чувствительность телу.</p></div></div></section>
 <section class="chap" style="background-image:url(img/dyhanie-bali.jpg);background-position:center 40%"><div class="in"><div><h2>Дыхание</h2><p>Дыхательные практики замедляют ритм и переключают на покой.</p></div></div></section>
 <section class="chap r" style="background-image:url(img/smeh-gruppa.jpg);background-position:60% center"><div class="in"><div><h2>Смехотерапия</h2><p>Помогает отпустить накопленное напряжение. Сначала смеёмся понарошку, потом по-настоящему.</p></div></div></section>
 <section class="chap" style="background-image:url(img/om-kovrik.jpg);background-position:center 62%"><div class="in"><div><h2>Медитация</h2><p>Внимание к дыханию, звукам и ощущениям тела. Даёт ясность, в которой восстанавливаются силы. В конце практика Метта, тепло к себе и другим.</p></div></div></section>
@@ -481,7 +483,7 @@ p,.lead{text-wrap:pretty}
 </main>
 
 <footer><div class="wrap"><nav class="foot-nav" aria-label="Практики"><a href="#top">Метод глубокой релаксации</a><a href="https://psichotherapy.ru/pohody/" target="_blank" rel="noopener">Трансформационные походы</a><a href="https://t.me/oumShiva108_bot?start=noting_off" target="_blank" rel="noopener">Ноутинг</a><a href="https://t.me/i_am_oum" target="_blank" rel="noopener">Telegram Артёма</a><a href="https://psichotherapy.ru/" target="_blank" rel="noopener">Консультации психолога</a></nav>
-<details class="cr"><summary>фото</summary><p>Дыхание: Tjioeke, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Смехотерапия: Worthy FM, Flickr, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Водопад Ба Хо: Tycho, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Карта: © участники <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. Остальные фото и видео сняты на практике в ДоброДоме.</p></details></div></footer>
+<details class="cr"><summary>фото</summary><p>Телесные упражнения: Raquel Aviani, Secom UnB (Universidade de Brasília), Flickr, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Дыхание: Tjioeke, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Смехотерапия: Worthy FM, Flickr, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Водопад Ба Хо: Tycho, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Карта: © участники <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. Остальные фото и видео сняты на практике в ДоброДоме.</p></details></div></footer>
 
 <script>
 (function(){function fit(){var box=document.querySelector('.h5-t');if(!box)return;box.querySelectorAll('.fit').forEach(function(el){var w=box.clientWidth-(el.classList.contains('b')?8:0);el.style.fontSize='100px';var r=el.scrollWidth;var fs=97*w/r;if(el.classList.contains('b'))fs=Math.min(fs,170);el.style.fontSize=fs+'px';});}
