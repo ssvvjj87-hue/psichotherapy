@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" id="top">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -277,11 +277,49 @@ nav a{font-size:13px;padding:6px 9px}
 @media(max-width:700px){.ans{padding-right:4px}.qa summary{padding:18px 2px}}
 
 .ready .cta-row{margin-top:28px;text-align:center}
+
+/* Общее для всех страниц практик: меню «Практики», карточки практик, карта */
+.pmenu{position:relative;flex:none}
+.pmenu summary{list-style:none;cursor:pointer;padding:8px 16px;border-radius:999px;font-weight:700;font-size:15px;color:#fff;background:#D9692E;letter-spacing:.03em;display:flex;align-items:center;gap:8px;min-height:40px}
+.pmenu summary::-webkit-details-marker{display:none}
+.pmenu summary::after{content:"";width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+.pmenu[open] summary::after{transform:rotate(-135deg) translateY(-2px)}
+.pmenu summary:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
+.pmenu .list{position:absolute;right:0;top:calc(100% + 8px);width:min(300px,calc(100vw - 24px));background:#FFF9F3;border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px rgba(46,58,85,.18);padding:8px;z-index:20;display:grid;gap:2px}
+.pmenu .list a{display:block;padding:10px 12px;border-radius:10px;text-decoration:none;color:var(--plum);font-weight:600;font-size:15px;letter-spacing:0}
+.pmenu .list a small{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:2px}
+.pmenu .list a:hover,.pmenu .list a:focus-visible{background:var(--sand);outline:none}
+.pmenu .list a[aria-current]{background:var(--sand)}
+.pmenu .list a[aria-current] small::after{content:" · вы здесь";color:#D9692E}
+nav .wrap{overflow:visible}
+@media(max-width:700px){.pmenu summary{font-size:13px;padding:6px 12px;min-height:34px}.pmenu{order:-1}}
+.prak{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:30px}
+.prak a{display:flex;flex-direction:column;text-decoration:none;color:inherit;background:#FFF9F3;border:1px solid rgba(62,47,102,.10);border-radius:22px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.prak a:hover,.prak a:focus-visible{transform:translateY(-3px);box-shadow:0 14px 34px rgba(62,47,102,.12);outline:none}
+.prak .ph{height:200px;background:var(--sand) center/cover no-repeat}
+.prak .ph.none{background:linear-gradient(135deg,#E9C9AE,#F1E2D2);display:flex;align-items:flex-end;padding:16px 18px;font-family:"Playfair Display",serif;font-style:italic;color:var(--plum);font-size:18px}
+.prak .tx{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+.prak .tag{font-size:13px;font-weight:600;color:#8A6A2E;letter-spacing:.04em}
+.prak h3{margin:0;font-family:"Tenor Sans",sans-serif;font-size:22px;text-transform:uppercase;letter-spacing:.04em;color:#2a2346}
+.prak p{margin:0;font-size:16px;color:var(--ink)}
+.prak .go{margin-top:auto;padding-top:10px;font-weight:700;color:#D9692E;font-size:15px}
+.prak .go::after{content:" →"}
+.foot-nav{position:static;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;padding:28px 0 12px}
+.foot-nav a{color:var(--plum);font-weight:600;font-size:14px;text-decoration:none}
+#more{padding-top:0}
+@media(min-width:701px){.prak{grid-template-columns:repeat(2,minmax(0,1fr))}.prak .ph{height:240px}}
 </style>
 </head>
 <body>
 <nav aria-label="Разделы"><div class="wrap">
 <a href="#who">Для кого</a><a href="#gain">Что вы получите</a><a href="#path">Как проходит день</a><a href="#routes">Маршруты</a><a href="#om">Ведущий</a>
+<details class="pmenu"><summary>Практики</summary><div class="list">
+<a href="#top" aria-current="page">Трансформационные походы<small>один день у водопадов</small></a>
+<a href="https://psichotherapy.ru/mgr/" target="_blank" rel="noopener">Метод глубокой релаксации<small>офлайн, ДоброДом</small></a>
+<a href="https://psichotherapy.ru/om-chanting/" target="_blank" rel="noopener">ОМ-чантинг<small>совместное звучание в кругу</small></a>
+<a href="https://t.me/oumShiva108_bot?start=noting_off" target="_blank" rel="noopener">Ноутинг<small>групповая практика, запись в боте</small></a>
+<a href="https://psichotherapy.ru/" target="_blank" rel="noopener">Консультации психолога<small>личная работа со мной</small></a>
+</div></details>
 </div></nav>
 <header class="h5">
 <div class="h5-in">
@@ -358,6 +396,16 @@ nav a{font-size:13px;padding:6px 9px}
 <details class="qa"><summary>С какого возраста можно?</summary><div class="ans"><p>Только взрослые, с 19 лет.</p></div></details>
 <details class="qa"><summary>А если пойдут дожди?</summary><div class="ans"><p>Накануне смотрим прогноз. После сильных ливней вода мутная и камни скользкие, поэтому не купаемся у водопадов, выбираем спокойное место или переносим выезд. Темп задаёт самый медленный участник, ведущий считает группу на каждой остановке.</p></div></details>
 </div></div></section>
+<section id="more"><div class="wrap">
+<h2 class="center">Другие практики</h2>
+<p class="lead center-lead">Можно начать с любой.</p>
+<div class="prak">
+<a href="https://psichotherapy.ru/mgr/" target="_blank" rel="noopener"><div class="ph" style="background-image:url(img/krug-dobrodom.jpg)"></div><div class="tx"><span class="tag">Офлайн в ДоброДоме</span><h3>Метод глубокой релаксации</h3><p>Два часа телесных упражнений, дыхания, смехотерапии и медитации.</p><span class="go">Подробнее</span></div></a>
+<a href="https://psichotherapy.ru/om-chanting/" target="_blank" rel="noopener"><div class="ph" style="background-image:url(img/om-krugi.jpg)"></div><div class="tx"><span class="tag">Офлайн в ДоброДоме, оплата по сердцу</span><h3>ОМ-чантинг</h3><p>Садимся в круг и вместе тянем один звук. 45 минут, в конце тишина. Петь уметь не нужно.</p><span class="go">Подробнее</span></div></a>
+<a href="https://t.me/oumShiva108_bot?start=noting_off" target="_blank" rel="noopener"><div class="ph none">Душевные встречи</div><div class="tx"><span class="tag">Групповая практика</span><h3>Ноутинг</h3><p>Учимся замечать и называть то, что обычно скрываем от людей и от себя. Спокойно, в группе, с поддержкой.</p><span class="go">Записаться в боте</span></div></a>
+<a href="https://psichotherapy.ru/" target="_blank" rel="noopener"><div class="ph" style="background-image:url(img/konsult.jpg);background-position:center 4%"></div><div class="tx"><span class="tag">Личная работа</span><h3>Консультации психолога</h3><p>Тревога, самооценка, отношения, выгорание, страхи. Индивидуальные встречи онлайн.</p><span class="go">Подробнее</span></div></a>
+</div>
+</div></section>
 <section class="ready"><div class="wrap"><p>Никакой подготовки не нужно. Если вы ни разу не медитировали и давно не ходили пешком, всё равно справитесь.</p><div class="cta-row cta-solo"><a class="btn" href="https://t.me/oumShiva108_bot" target="_blank" rel="noopener">Присоединиться</a></div></div></section>
 
 
@@ -369,7 +417,8 @@ nav a{font-size:13px;padding:6px 9px}
 
 
 
-<footer><div class="wrap"><details class="cr"><summary>фото</summary><p>Tycho, pqthong0911, Dinh Ngoc Binh, Tho nau: Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Unsplash: CC0. Гора Ко Тиен: Tdangkhoa, Wikimedia Commons, CC BY-SA 3.0.</p></details></div></footer>
+<footer><div class="wrap"><nav class="foot-nav" aria-label="Практики"><a href="#top">Трансформационные походы</a><a href="https://psichotherapy.ru/mgr/" target="_blank" rel="noopener">Метод глубокой релаксации</a><a href="https://psichotherapy.ru/om-chanting/" target="_blank" rel="noopener">ОМ-чантинг</a><a href="https://t.me/oumShiva108_bot?start=noting_off" target="_blank" rel="noopener">Ноутинг</a><a href="https://psichotherapy.ru/" target="_blank" rel="noopener">Консультации психолога</a></nav>
+<details class="cr"><summary>фото</summary><p>Озеро с кругами: Alexis Courthoud, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, изменены цвета и кадр. Tycho, pqthong0911, Dinh Ngoc Binh, Tho nau: Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Unsplash: CC0. Гора Ко Тиен: Tdangkhoa, Wikimedia Commons, CC BY-SA 3.0.</p></details></div></footer>
 
 <script>
 {
@@ -419,5 +468,6 @@ document.getElementById('steps').innerHTML=steps.map(s=>`<li><time>${s[0]}</time
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);window.addEventListener('resize',fit);fit();})();
 </script>
 <script>(function(){function n(){var e=document.querySelector('nav');if(e)document.documentElement.style.setProperty('--navh',e.offsetHeight+'px')}n();addEventListener('resize',n);if(document.fonts)document.fonts.ready.then(n)})();</script>
+<script>{const m=document.querySelector(".pmenu");if(m){document.addEventListener("click",e=>{if(!m.contains(e.target))m.open=false});m.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>m.open=false));document.addEventListener("keydown",e=>{if(e.key==="Escape")m.open=false})}}</script>
 </body>
 </html>
