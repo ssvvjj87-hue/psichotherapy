@@ -363,6 +363,15 @@ p,.lead{text-wrap:pretty}
 .btn:not(.small){padding-left:106px;padding-right:106px;max-width:100%}
 @media(max-width:480px){.btn:not(.small){padding-left:34px;padding-right:34px}}
 @media(min-width:701px){.prak{grid-template-columns:repeat(2,minmax(0,1fr))}.prak .ph{height:240px}}
+/* карточка с двумя ссылками: карта и запись */
+.prak .pc{display:flex;flex-direction:column;background:#FFF9F3;border:1px solid rgba(62,47,102,.10);border-radius:22px;overflow:hidden}
+.prak .pc a{background:none;border:0;border-radius:0;overflow:visible;transform:none;box-shadow:none}
+.prak .pc a.ph{display:block;position:relative;background:var(--sand) center/cover no-repeat}
+.prak .pc a.ph small{position:absolute;left:10px;bottom:6px;font-size:10.5px;color:#3A3342;background:rgba(255,249,243,.85);padding:1px 6px;border-radius:4px}
+.prak .pc .two{margin-top:auto;padding-top:10px;display:flex;flex-wrap:wrap;gap:8px 22px}
+.prak .pc a.go{display:inline;margin:0;padding:4px 0}
+.prak .pc a:hover,.prak .pc a:focus-visible{box-shadow:none;transform:none;text-decoration:underline}
+.prak .pc a:focus-visible{outline:2px solid var(--plum);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -372,7 +381,7 @@ p,.lead{text-wrap:pretty}
 <a href="#top" aria-current="page">Метод глубокой релаксации<small>офлайн, ДоброДом</small></a>
 <a href="https://psichotherapy.ru/pohody/" target="_blank" rel="noopener">Трансформационные походы<small>один день у водопадов</small></a>
 <a href="https://psichotherapy.ru/om-chanting/" target="_blank" rel="noopener">ОМ-чантинг<small>совместное звучание в кругу</small></a>
-<a href="https://t.me/oumShiva108_bot?start=noting_off" target="_blank" rel="noopener">Ноутинг<small>групповая практика, запись в боте</small></a>
+<a href="https://t.me/oumShiva108_bot?start=noting_off" target="_blank" rel="noopener">Ноутинг<small>офлайн, ДоброДом</small></a>
 <a href="https://psichotherapy.ru/" target="_blank" rel="noopener">Консультации психолога<small>личная работа со мной</small></a>
 </div></details>
 </div></nav>
@@ -477,7 +486,7 @@ p,.lead{text-wrap:pretty}
 <div class="prak">
 <a href="https://psichotherapy.ru/pohody/" target="_blank" rel="noopener"><div class="ph" style="background-image:url(img/baho.jpg)"></div><div class="tx"><span class="tag">Один день на природе</span><h3>Трансформационные походы</h3><p>Выезд из Нячанга к водопадам и рекам. Медитация при ходьбе, практики у воды, купание.</p><span class="go">Подробнее</span></div></a>
 <a href="https://psichotherapy.ru/om-chanting/" target="_blank" rel="noopener"><div class="ph" style="background-image:url(img/om-krugi.jpg)"></div><div class="tx"><span class="tag">Офлайн в ДоброДоме, оплата по сердцу</span><h3>ОМ-чантинг</h3><p>Садимся в круг и вместе тянем один звук. 45 минут, в конце тишина. Петь уметь не нужно.</p><span class="go">Подробнее</span></div></a>
-<a href="https://t.me/oumShiva108_bot?start=noting_off" target="_blank" rel="noopener"><div class="ph none">Душевные встречи</div><div class="tx"><span class="tag">Групповая практика</span><h3>Ноутинг</h3><p>Учимся замечать и называть то, что обычно скрываем от людей и от себя. Спокойно, в группе, с поддержкой.</p><span class="go">Записаться в боте</span></div></a>
+<div class="pc"><a class="ph" href="https://maps.app.goo.gl/ZvHd8huRkT7m5uWZA" target="_blank" rel="noopener" style="background-image:url(img/karta.jpg)" aria-label="ДоброДом на карте"><small>© участники OpenStreetMap</small></a><div class="tx"><span class="tag">Офлайн в ДоброДоме</span><h3>Ноутинг</h3><p>Учимся замечать и называть то, что обычно скрываем от людей и от себя. Спокойно, в группе, с поддержкой.</p><div class="two"><a class="go" href="https://t.me/oumShiva108_bot?start=noting_off" target="_blank" rel="noopener">Записаться в боте</a><a class="go" href="https://maps.app.goo.gl/ZvHd8huRkT7m5uWZA" target="_blank" rel="noopener">ДоброДом на карте</a></div></div></div>
 <a href="https://psichotherapy.ru/" target="_blank" rel="noopener"><div class="ph" style="background-image:url(img/konsult.jpg);background-position:center 4%"></div><div class="tx"><span class="tag">Личная работа</span><h3>Консультации психолога</h3><p>Тревога, самооценка, отношения, выгорание, страхи. Индивидуальные встречи онлайн.</p><span class="go">Подробнее</span></div></a>
 </div>
 </div></section>
